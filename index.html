@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Uzantı Avcısı: Sunny'nin Macerası</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #050814;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100%;
+      overflow: hidden;
+    }
+    #game-container {
+      box-shadow: 0 0 40px rgba(0, 255, 200, 0.25);
+    }
+  </style>
+</head>
+<body>
+  <div id="game-container"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.70.0/dist/phaser.min.js"></script>
+
+  <script src="src/config.js"></script>
+  <script src="src/assets/BtgLogoData.js"></script>
+  <script src="src/audio/SoundFX.js"></script>
+  <script src="src/data/level1.js"></script>
+  <script src="src/data/level2.js"></script>
+  <script src="src/data/level3.js"></script>
+  <script src="src/data/level4.js"></script>
+  <script src="src/data/level5.js"></script>
+  <script src="src/objects/Player.js"></script>
+  <script src="src/objects/Collectible.js"></script>
+  <script src="src/objects/Virus.js"></script>
+  <script src="src/objects/ChaserVirus.js"></script>
+  <script src="src/objects/FlyingVirus.js"></script>
+  <script src="src/objects/Door.js"></script>
+  <script src="src/objects/HealthPickup.js"></script>
+  <script src="src/ui/InfoCard.js"></script>
+  <script src="src/ui/HUD.js"></script>
+  <script src="src/ui/Quiz.js"></script>
+  <script src="src/ui/BtgBranding.js"></script>
+  <script src="src/scenes/BootScene.js"></script>
+  <script src="src/scenes/MenuScene.js"></script>
+  <script src="src/scenes/EndScene.js"></script>
+  <script src="src/scenes/BaseLevelScene.js"></script>
+  <script src="src/scenes/Level1Scene.js"></script>
+  <script src="src/scenes/Level2Scene.js"></script>
+  <script src="src/scenes/Level3Scene.js"></script>
+  <script src="src/scenes/Level4Scene.js"></script>
+  <script src="src/scenes/Level5Scene.js"></script>
+  <script src="src/main.js"></script>
+</body>
+</html>
